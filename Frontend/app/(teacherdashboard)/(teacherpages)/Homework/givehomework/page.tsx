@@ -98,7 +98,7 @@ const AddHomeworkPage = () => {
         method: "POST",
         headers: {
           Authorization: `Bearer ${token}`,
-          // ❌ Do not manually set Content-Type when sending FormData
+          //  Do not manually set Content-Type when sending FormData
         },
         body: formData,
       });
